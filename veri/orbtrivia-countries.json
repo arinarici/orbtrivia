@@ -1,7 +1,7 @@
 {
  "title": "Orbtrivia country table",
- "version": "1.0",
- "date": "2027-01-01",
+ "version": "1.1",
+ "date": "2027-01-02",
  "license": "Open Database License (ODbL) 1.0",
  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
  "notice": "Contains information from mledoze/countries (https://github.com/mledoze/countries), which is made available here under the Open Database License (ODbL).",
@@ -27,7 +27,7 @@
    "license": "Public domain"
   }
  ],
- "changes": "Merged with Wikidata; values the sources disagree on were left out; names given in Turkish and English; coordinates moved onto land where needed.",
+ "changes": "Merged with Wikidata; values the sources disagree on were left out; some borders, languages and names corrected by hand; names given in Turkish and English; coordinates moved onto land where needed.",
  "countries": [
   {
    "code": "ZW",
@@ -2836,7 +2836,7 @@
    },
    "currency": {
     "tr": "Lira",
-    "en": "Lira"
+    "en": "Pound"
    },
    "languages": [
     {
@@ -3123,7 +3123,7 @@
      "en": "Grimeton Radio Station"
     },
     {
-     "tr": "High Sahili",
+     "tr": "Yüksek Sahil",
      "en": "High Coast"
     },
     {
@@ -3291,7 +3291,7 @@
    },
    "currency": {
     "tr": "Lira",
-    "en": "Lira"
+    "en": "Pound"
    },
    "languages": [
     {
@@ -3380,7 +3380,7 @@
    },
    "currency": {
     "tr": "Lira",
-    "en": "Lira"
+    "en": "Pound"
    },
    "languages": [
     {
@@ -3525,12 +3525,7 @@
      "en": "Seylanca"
     }
    ],
-   "borders": [
-    {
-     "tr": "Hindistan",
-     "en": "India"
-    }
-   ],
+   "borders": [],
    "borders_all": [
     {
      "tr": "Hindistan",
@@ -3597,6 +3592,10 @@
     {
      "tr": "İspanyolca",
      "en": "Spanish"
+    },
+    {
+     "tr": "Katalanca",
+     "en": "Catalan"
     }
    ],
    "borders": [
@@ -4252,6 +4251,14 @@
     {
      "tr": "Slovence",
      "en": "Slovene"
+    },
+    {
+     "tr": "Macarca",
+     "en": "Hungarian"
+    },
+    {
+     "tr": "İtalyanca",
+     "en": "Italian"
     }
    ],
    "borders": [
@@ -5451,10 +5458,6 @@
      "en": "Lena Pillars"
     },
     {
-     "tr": "Zelenogorsk, Sankt-Peterburg",
-     "en": "Zelenogorsk"
-    },
-    {
      "tr": "Altaylar'daki Altın Dağlar",
      "en": "Golden Mountains of Altai"
     }
@@ -5804,7 +5807,7 @@
      "en": "Wieliczka Salt Mine"
     },
     {
-     "tr": "Centennial Hall",
+     "tr": "Yüzyıl Salonu",
      "en": "Centennial Hall"
     },
     {
@@ -6508,7 +6511,7 @@
      "en": "Bahla Fort"
     },
     {
-     "tr": "Frankincense Toprakları",
+     "tr": "Günlük Ağacı Diyarı",
      "en": "Land of Frankincense"
     },
     {
@@ -8494,11 +8497,11 @@
      "en": "George Town"
     },
     {
-     "tr": "Kinebalu Ulusal Parkı",
+     "tr": "Kinabalu Ulusal Parkı",
      "en": "Kinabalu Park"
     },
     {
-     "tr": "Gugung Mulu Ulusal Parkı",
+     "tr": "Gunung Mulu Ulusal Parkı",
      "en": "Gunung Mulu National Park"
     },
     {
@@ -8696,7 +8699,7 @@
    },
    "currency": {
     "tr": "Dinar",
-    "en": "Dinar"
+    "en": "Denar"
    },
    "languages": [
     {
@@ -9222,7 +9225,7 @@
    },
    "currency": {
     "tr": "Lira",
-    "en": "Lira"
+    "en": "Pound"
    },
    "languages": [
     {
@@ -10817,7 +10820,7 @@
    },
    "currency": {
     "tr": "Rupi",
-    "en": "Rupee"
+    "en": "Rupiah"
    },
    "languages": [
     {
@@ -11826,7 +11829,7 @@
      "en": "Acropolis of Athens"
     },
     {
-     "tr": "Mycenae",
+     "tr": "Miken",
      "en": "Mycenae"
     },
     {
@@ -12844,6 +12847,14 @@
     {
      "tr": "Amharca",
      "en": "Amharic"
+    },
+    {
+     "tr": "Somalice",
+     "en": "Somali"
+    },
+    {
+     "tr": "Tigrinya dili",
+     "en": "Tigrinya"
     }
    ],
    "borders": [
@@ -13231,7 +13242,7 @@
    },
    "currency": {
     "tr": "Lira",
-    "en": "Lira"
+    "en": "Pound"
    },
    "languages": [
     {
@@ -13631,6 +13642,10 @@
     {
      "tr": "Almanya",
      "en": "Germany"
+    },
+    {
+     "tr": "Kanada",
+     "en": "Canada"
     }
    ],
    "highest_point": null,
@@ -13728,7 +13743,7 @@
     }
    ],
    "highest_point": {
-    "tr": "Śnieżka",
+    "tr": "Sněžka",
     "en": "Sněžka"
    },
    "sights": [
@@ -14291,7 +14306,7 @@
      "en": "Virunga National Park"
     },
     {
-     "tr": "Okapi Doğa Siti",
+     "tr": "Okapi Yaban Hayatı Koruma Alanı",
      "en": "Okapi Wildlife Reserve"
     },
     {
@@ -15228,6 +15243,10 @@
     {
      "tr": "Amerika Birleşik Devletleri",
      "en": "United States"
+    },
+    {
+     "tr": "Danimarka",
+     "en": "Denmark"
     }
    ],
    "highest_point": {
@@ -15374,7 +15393,7 @@
    "highest_point": null,
    "sights": [
     {
-     "tr": "Dja Doğa Siti",
+     "tr": "Dja Yaban Hayatı Koruma Alanı",
      "en": "Dja Faunal Reserve"
     }
    ],
@@ -18010,10 +18029,6 @@
     {
      "tr": "Peştuca",
      "en": "Pashto"
-    },
-    {
-     "tr": "Türkmence",
-     "en": "Turkmen"
     }
    ],
    "languages_all": [
@@ -18056,6 +18071,10 @@
     {
      "tr": "Pamir dilleri",
      "en": "Pamir dilleri"
+    },
+    {
+     "tr": "Farsça",
+     "en": "Persian"
     }
    ],
    "borders": [
@@ -18116,8 +18135,8 @@
    },
    "sights": [
     {
-     "tr": "Bamyan Buda heykelleri",
-     "en": "Buddhas of Bamiyan"
+     "tr": "Bamyan Vadisi",
+     "en": "Bamyan Valley"
     },
     {
      "tr": "Cam Minaresi",
